@@ -1,0 +1,14 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f1e9;color:#172e29;font:16px system-ui,sans-serif;min-height:100vh;display:grid;place-items:center;padding:32px}
+main{max-width:760px;width:100%;background:#fffdf8;border:1px solid #dcded2;border-radius:28px;padding:56px;box-shadow:0 16px 50px #172e2910}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#48765f;font-weight:700}
+.badge{letter-spacing:.04em;text-transform:none;font-size:13px;background:#1d604a;color:#fff;border-radius:999px;padding:6px 12px}
+h1{font-size:52px;line-height:1.05;letter-spacing:-.05em;margin:22px 0}
+p{color:#59675e;line-height:1.6}
+.controls{display:flex;align-items:center;gap:20px;margin-top:36px}
+button{border:0;border-radius:12px;padding:16px 22px;font:600 16px system-ui;cursor:pointer;background:#1d604a;color:white}
+button.secondary{background:#e7ece5;color:#172e29}
+output{font-size:48px;font-weight:700;min-width:64px;text-align:center}
+h2{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#48765f;margin:40px 0 12px}
+ol{margin:0;padding-left:20px;color:#172e29;line-height:1.8;font-family:ui-monospace,monospace;font-size:14px}
+.foot{font-size:12px;border-top:1px solid #e4e5dd;padding-top:24px;margin-top:40px}
